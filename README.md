@@ -26,36 +26,6 @@ Python · Flask · Beautiful Soup · Requests · PyMongo · HTML/CSS
 └── static/             # Styling assets
 ```
 
-## Getting Started
-
-### Prerequisites
-
-- Python 3.9 or later
-- A MongoDB deployment
-
-### Installation
-
-```bash
-git clone https://github.com/Akashshiva/Flipkart_Review_Scraping.git
-cd Flipkart_Review_Scraping
-python -m venv .venv
-# Windows
-.venv\Scripts\activate
-# macOS/Linux
-source .venv/bin/activate
-pip install -r requirements.txt
-```
-
-Configure the application with a MongoDB connection string before running it. Keep credentials out of source control and supply them through an environment variable or local configuration file.
-
-### Run Locally
-
-```bash
-python app.py
-```
-
-Open the local address shown by Flask, submit a product search term, and review the results.
-
 ## Data Fields
 
 Each saved review record contains:
@@ -73,7 +43,3 @@ Each saved review record contains:
 - HTML selectors can break when Flipkart changes its website.
 - Only reviews available in the fetched page are collected.
 - This project is intended for educational and portfolio use.
-
-## License
-
-No license has been specified. Add a license before using or distributing this project beyond personal or educational purposes.
